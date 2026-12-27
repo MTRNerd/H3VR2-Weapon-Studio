@@ -43,7 +43,7 @@ Some newer Quest software versions hide `Android/data` from regular Windows File
 
 ## 3. First-Time Setup (Left Side: "Tools & Pack Setup")
 Use the **Browse** buttons to point the app to three spots:
-1. **H3VR2-Mod-Manager tools dir** — Your mod manager's `.../tools/weapon-builder/tools` folder.
+1. **[H3VR2-Mod-Manager](https://github.com/faulteatscabages/H3VR2-Mod-Manager/tree/main) tools dir** — Your mod manager's `.../tools/weapon-builder/tools` folder.
 2. **footlong.base.hdog (your Quest copy)** — The file you copied off your headset in Step 2.
 3. **Output folder (.h3mod export)** — Where you want finished `.h3mod` files saved.
 
